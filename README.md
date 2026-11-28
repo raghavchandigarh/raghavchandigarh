@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Raghav 👋
 
-<!--
-**raghavchandigarh/raghavchandigarh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering student at Politecnico di Torino, Italy.
 
-Here are some ideas to get you started:
+💻 Interested in Software Engineering, Backend Development, and building reliable, maintainable applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- **Languages:** TypeScript, JavaScript, SQL
+- **Backend:** Node.js, Express
+- **Frontend:** React
+- **Database:** PostgreSQL, Prisma
+- **Tools:** Git, GitHub, Docker, Jest, SonarQube
+
+### 🚀 Featured Project
+
+**Mountain Hut — Software Engineering II**
+
+A collaborative full-stack application developed as part of a university software engineering project.
+
+- Implemented backend APIs and database operations
+- Developed features for hiker reservations and party requirements
+- Worked with TypeScript, Express, Prisma, and PostgreSQL
+- Contributed to code reviews, automated testing, and code quality improvements
+- Collaborated in an Agile development environment
+
+[View Project](https://github.com/soft-eng-II-team-1/mountain-hut)
+
+### 📫 Connect with Me
+
+- GitHub: [@raghavchandigarh](https://github.com/raghavchandigarh)
+- LinkedIn: [(https://www.linkedin.com/in/engineersharmaraghav/)]
