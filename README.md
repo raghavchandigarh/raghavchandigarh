@@ -28,4 +28,4 @@ A collaborative full-stack application developed as part of a university softwar
 ### 📫 Connect with Me
 
 - GitHub: [@raghavchandigarh](https://github.com/raghavchandigarh)
-- LinkedIn: [(https://www.linkedin.com/in/engineersharmaraghav/)]
+- LinkedIn: [Raghav Sharma](https://www.linkedin.com/in/engineersharmaraghav/)
